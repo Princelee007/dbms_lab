@@ -1,0 +1,193 @@
+<mxfile host="65bd71144e">
+    <diagram id="d" name="Page-1">
+        <mxGraphModel dx="1344" dy="1312" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="920" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="t" parent="1" style="text;html=1;align=center;fontSize=20;fontStyle=1;" value="ER Diagram for University Management" vertex="1">
+                    <mxGeometry height="30" width="440" x="380" as="geometry"/>
+                </mxCell>
+                <mxCell id="per" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="Person" vertex="1">
+                    <mxGeometry height="40" width="120" x="40" y="430" as="geometry"/>
+                </mxCell>
+                <mxCell id="isa" parent="1" style="triangle;whiteSpace=wrap;html=1;align=center;" value="ISA" vertex="1">
+                    <mxGeometry height="60" width="70" x="195" y="420" as="geometry"/>
+                </mxCell>
+                <mxCell id="stu" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="Student" vertex="1">
+                    <mxGeometry height="40" width="120" x="310" y="230" as="geometry"/>
+                </mxCell>
+                <mxCell id="fac" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="Faculty" vertex="1">
+                    <mxGeometry height="40" width="120" x="310" y="630" as="geometry"/>
+                </mxCell>
+                <mxCell id="p1" parent="1" style="ellipse;fontStyle=4;whiteSpace=wrap;html=1;align=center;" value="Person_ID" vertex="1">
+                    <mxGeometry height="36" width="100" x="30" y="342" as="geometry"/>
+                </mxCell>
+                <mxCell id="p2" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;" value="Name" vertex="1">
+                    <mxGeometry height="36" width="100" x="30" y="522" as="geometry"/>
+                </mxCell>
+                <mxCell id="cg" parent="1" style="ellipse;dashed=1;whiteSpace=wrap;html=1;align=center;" value="CGPA" vertex="1">
+                    <mxGeometry height="36" width="100" x="180" y="232" as="geometry"/>
+                </mxCell>
+                <mxCell id="liv" parent="1" style="rhombus;whiteSpace=wrap;html=1;align=center;" value="LIVES_IN" vertex="1">
+                    <mxGeometry height="56" width="110" x="425" y="112" as="geometry"/>
+                </mxCell>
+                <mxCell id="room" parent="1" style="shape=ext;margin=3;double=1;whiteSpace=wrap;html=1;align=center;" value="Hostel_Room" vertex="1">
+                    <mxGeometry height="44" width="120" x="600" y="118" as="geometry"/>
+                </mxCell>
+                <mxCell id="has" parent="1" style="shape=rhombus;double=1;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;" value="HAS" vertex="1">
+                    <mxGeometry height="60" width="110" x="785" y="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="hos" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="Hostel" vertex="1">
+                    <mxGeometry height="40" width="120" x="960" y="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="rn" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;" value="&lt;span style=&quot;border-bottom:1px dashed&quot;&gt;Room_No&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="36" width="100" x="610" y="42" as="geometry"/>
+                </mxCell>
+                <mxCell id="h1" parent="1" style="ellipse;fontStyle=4;whiteSpace=wrap;html=1;align=center;" value="Hostel_ID" vertex="1">
+                    <mxGeometry height="36" width="100" x="890" y="42" as="geometry"/>
+                </mxCell>
+                <mxCell id="dep" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="Department" vertex="1">
+                    <mxGeometry height="40" width="120" x="540" y="430" as="geometry"/>
+                </mxCell>
+                <mxCell id="d1" parent="1" style="ellipse;fontStyle=4;whiteSpace=wrap;html=1;align=center;" value="Dept_ID" vertex="1">
+                    <mxGeometry height="36" width="100" x="450" y="482" as="geometry"/>
+                </mxCell>
+                <mxCell id="d2" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;" value="Dept_Name" vertex="1">
+                    <mxGeometry height="36" width="100" x="660" y="402" as="geometry"/>
+                </mxCell>
+                <mxCell id="off" parent="1" style="rhombus;whiteSpace=wrap;html=1;align=center;" value="OFFERS" vertex="1">
+                    <mxGeometry height="56" width="110" x="660" y="522" as="geometry"/>
+                </mxCell>
+                <mxCell id="cou" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="Course" vertex="1">
+                    <mxGeometry height="40" width="120" x="770" y="630" as="geometry"/>
+                </mxCell>
+                <mxCell id="tea" parent="1" style="rhombus;whiteSpace=wrap;html=1;align=center;" value="TEACHES" vertex="1">
+                    <mxGeometry height="56" width="110" x="545" y="622" as="geometry"/>
+                </mxCell>
+                <mxCell id="c1" parent="1" style="ellipse;fontStyle=4;whiteSpace=wrap;html=1;align=center;" value="Course_Code" vertex="1">
+                    <mxGeometry height="36" width="100" x="710" y="732" as="geometry"/>
+                </mxCell>
+                <mxCell id="c2" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;" value="Course_Name" vertex="1">
+                    <mxGeometry height="36" width="100" x="850" y="732" as="geometry"/>
+                </mxCell>
+                <mxCell id="en" parent="1" style="shape=associativeEntity;whiteSpace=wrap;html=1;align=center;" value="Enrollment" vertex="1">
+                    <mxGeometry height="50" width="130" x="765" y="275" as="geometry"/>
+                </mxCell>
+                <mxCell id="gets" parent="1" style="rhombus;whiteSpace=wrap;html=1;align=center;" value="GETS" vertex="1">
+                    <mxGeometry height="56" width="110" x="915" y="272" as="geometry"/>
+                </mxCell>
+                <mxCell id="res" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="Result" vertex="1">
+                    <mxGeometry height="40" width="120" x="1050" y="280" as="geometry"/>
+                </mxCell>
+                <mxCell id="r1" parent="1" style="ellipse;fontStyle=4;whiteSpace=wrap;html=1;align=center;" value="Result_ID" vertex="1">
+                    <mxGeometry height="36" width="100" x="1060" y="202" as="geometry"/>
+                </mxCell>
+                <mxCell id="r2" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;" value="Grade" vertex="1">
+                    <mxGeometry height="36" width="100" x="1060" y="362" as="geometry"/>
+                </mxCell>
+                <mxCell id="h" parent="1" style="rhombus;whiteSpace=wrap;html=1;align=center;" value="HAS" vertex="1">
+                    <mxGeometry height="56" width="110" x="915" y="622" as="geometry"/>
+                </mxCell>
+                <mxCell id="exa" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="Exam" vertex="1">
+                    <mxGeometry height="40" width="120" x="1060" y="630" as="geometry"/>
+                </mxCell>
+                <mxCell id="x1" parent="1" style="ellipse;fontStyle=4;whiteSpace=wrap;html=1;align=center;" value="Exam_ID" vertex="1">
+                    <mxGeometry height="36" width="100" x="1070" y="552" as="geometry"/>
+                </mxCell>
+                <mxCell id="x2" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;" value="Exam_Date" vertex="1">
+                    <mxGeometry height="36" width="100" x="1070" y="712" as="geometry"/>
+                </mxCell>
+                <mxCell id="e0" edge="1" parent="1" source="per" style="endArrow=none;html=1;fontSize=14;labelBackgroundColor=default;" target="p1" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e1" edge="1" parent="1" source="per" style="endArrow=none;html=1;fontSize=14;labelBackgroundColor=default;" target="p2" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e2" edge="1" parent="1" source="per" style="endArrow=none;html=1;fontSize=14;labelBackgroundColor=default;" target="isa" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e3" edge="1" parent="1" source="isa" style="endArrow=none;html=1;fontSize=14;labelBackgroundColor=default;" target="stu" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e4" edge="1" parent="1" source="isa" style="endArrow=none;html=1;fontSize=14;labelBackgroundColor=default;" target="fac" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e5" edge="1" parent="1" source="stu" style="endArrow=none;html=1;fontSize=14;labelBackgroundColor=default;" target="cg" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e7" edge="1" parent="1" source="stu" style="endArrow=none;html=1;fontSize=14;labelBackgroundColor=default;" target="liv" value="M">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e8" edge="1" parent="1" source="liv" style="endArrow=none;html=1;fontSize=14;labelBackgroundColor=default;" target="room" value="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e9" edge="1" parent="1" source="room" style="endArrow=none;html=1;fontSize=14;labelBackgroundColor=default;" target="rn" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e10" edge="1" parent="1" source="hos" style="endArrow=none;html=1;fontSize=14;labelBackgroundColor=default;" target="has" value="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e11" edge="1" parent="1" source="has" style="shape=link;html=1;fontSize=14;labelBackgroundColor=default;" target="room" value="M">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e12" edge="1" parent="1" source="hos" style="endArrow=none;html=1;fontSize=14;labelBackgroundColor=default;" target="h1" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e16" edge="1" parent="1" source="dep" style="endArrow=none;html=1;fontSize=14;labelBackgroundColor=default;" target="d1" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e17" edge="1" parent="1" source="dep" style="endArrow=none;html=1;fontSize=14;labelBackgroundColor=default;" target="d2" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e18" edge="1" parent="1" source="dep" style="endArrow=none;html=1;fontSize=14;labelBackgroundColor=default;" target="off" value="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e19" edge="1" parent="1" source="off" style="endArrow=none;html=1;fontSize=14;labelBackgroundColor=default;" target="cou" value="M">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e20" edge="1" parent="1" source="fac" style="endArrow=none;html=1;fontSize=14;labelBackgroundColor=default;" target="tea" value="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e21" edge="1" parent="1" source="tea" style="endArrow=none;html=1;fontSize=14;labelBackgroundColor=default;" target="cou" value="M">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e22" edge="1" parent="1" source="stu" style="endArrow=none;html=1;fontSize=14;labelBackgroundColor=default;" target="en" value="M">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e23" edge="1" parent="1" source="en" style="endArrow=none;html=1;fontSize=14;labelBackgroundColor=default;" target="cou" value="N">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e25" edge="1" parent="1" source="en" style="endArrow=none;html=1;fontSize=14;labelBackgroundColor=default;" target="gets" value="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e26" edge="1" parent="1" source="gets" style="endArrow=none;html=1;fontSize=14;labelBackgroundColor=default;" target="res" value="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e27" edge="1" parent="1" source="res" style="endArrow=none;html=1;fontSize=14;labelBackgroundColor=default;" target="r1" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e28" edge="1" parent="1" source="res" style="endArrow=none;html=1;fontSize=14;labelBackgroundColor=default;" target="r2" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e29" edge="1" parent="1" source="cou" style="endArrow=none;html=1;fontSize=14;labelBackgroundColor=default;" target="h" value="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e30" edge="1" parent="1" source="h" style="endArrow=none;html=1;fontSize=14;labelBackgroundColor=default;" target="exa" value="M">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e31" edge="1" parent="1" source="exa" style="endArrow=none;html=1;fontSize=14;labelBackgroundColor=default;" target="x1" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e32" edge="1" parent="1" source="exa" style="endArrow=none;html=1;fontSize=14;labelBackgroundColor=default;" target="x2" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e33" edge="1" parent="1" source="cou" style="endArrow=none;html=1;fontSize=14;labelBackgroundColor=default;" target="c1" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e34" edge="1" parent="1" source="cou" style="endArrow=none;html=1;fontSize=14;labelBackgroundColor=default;" target="c2" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
